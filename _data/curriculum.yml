@@ -460,4 +460,14 @@ tracks:
     name: 보충
     tag: theory
     description: 최신 논문을 다루다가 먼저 읽어야 한다고 판단해 추가한 선수 논문입니다.
-    papers: []
+    papers:
+      - id: extra-maskgit
+        title: "MaskGIT: Masked Generative Image Transformer"
+        short: MaskGIT
+        year: 2022
+        why: 이미지를 이산 코드로 바꾸고 가린 코드를 양방향으로 맞히며 여러 라운드에 걸쳐 채우는 생성 방식입니다. Jeveration 같은 한 번에 고르는 이산 생성 모델의 출발점입니다.
+      - id: extra-dmd
+        title: "One-step Diffusion with Distribution Matching Distillation"
+        short: DMD
+        year: 2023
+        why: 진짜 데이터로 배운 모델과 생성기 출력으로 배우는 보조 모델의 차이로 한 단계 생성기를 학습하는 분포 맞춤 증류입니다. 한 단계 이미지 생성 연구 다수가 이 틀을 씁니다.
