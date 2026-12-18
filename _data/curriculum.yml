@@ -471,3 +471,13 @@ tracks:
         short: DMD
         year: 2023
         why: 진짜 데이터로 배운 모델과 생성기 출력으로 배우는 보조 모델의 차이로 한 단계 생성기를 학습하는 분포 맞춤 증류입니다. 한 단계 이미지 생성 연구 다수가 이 틀을 씁니다.
+      - id: extra-universal-transformer
+        title: "Universal Transformers"
+        short: Universal Transformer
+        year: 2018
+        why: 층마다 다른 가중치 대신 같은 블록을 깊이 방향으로 반복해 적용하는 트랜스포머입니다. Recurloop, Ouro 같은 최근 루프 트랜스포머 연구의 출발점입니다.
+      - id: extra-huginn
+        title: "Scaling up Test-Time Compute with Latent Reasoning: A Recurrent Depth Approach"
+        short: Huginn
+        year: 2025
+        why: 입력부, 반복부, 출력부로 나눈 구조에서 반복부를 더 돌려 추론 시간에 계산을 늘리는 언어 모델입니다. Recurloop가 쓰는 Prelude–Core–Coda 틀이 여기서 나왔습니다.
