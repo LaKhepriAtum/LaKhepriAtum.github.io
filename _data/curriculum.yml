@@ -481,3 +481,13 @@ tracks:
         short: Huginn
         year: 2025
         why: 입력부, 반복부, 출력부로 나눈 구조에서 반복부를 더 돌려 추론 시간에 계산을 늘리는 언어 모델입니다. Recurloop가 쓰는 Prelude–Core–Coda 틀이 여기서 나왔습니다.
+      - id: extra-cotracker
+        title: "CoTracker: It is Better to Track Together"
+        short: CoTracker
+        year: 2023
+        why: 영상 속 여러 점을 하나씩이 아니라 함께 추적하며 점들 사이의 상관을 어텐션으로 쓰는 트랜스포머 추적기입니다. 로봇 정책이 학습 신호로 쓰는 점 궤적 대부분이 이런 추적기에서 나옵니다.
+      - id: extra-atm
+        title: "Any-point Trajectory Modeling for Policy Learning"
+        short: ATM
+        year: 2023
+        why: 영상 속 임의의 점이 앞으로 어디로 갈지 예측하고, 그 궤적을 길잡이로 삼아 행동 라벨이 적은 상태에서 정책을 학습합니다. Track Action Model처럼 점 궤적을 중간 표현으로 쓰는 조작 정책의 출발점입니다.
