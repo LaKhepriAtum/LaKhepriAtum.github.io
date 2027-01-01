@@ -491,3 +491,8 @@ tracks:
         short: ATM
         year: 2023
         why: 영상 속 임의의 점이 앞으로 어디로 갈지 예측하고, 그 궤적을 길잡이로 삼아 행동 라벨이 적은 상태에서 정책을 학습합니다. Track Action Model처럼 점 궤적을 중간 표현으로 쓰는 조작 정책의 출발점입니다.
+      - id: extra-vqvae
+        title: "Neural Discrete Representation Learning"
+        short: VQ-VAE
+        year: 2017
+        why: 인코더 출력을 코드북의 가장 가까운 벡터로 바꾸고, 직통 추정기와 코드북 손실, 커밋 손실로 학습하는 벡터 양자화 오토인코더입니다. 이미지와 오디오 토크나이저 대부분이 이 틀 위에 있고, Pull-Push VQ가 고치려는 보조 손실도 여기서 나왔습니다.
